@@ -35,15 +35,6 @@ PigHealthBench is a Chinese multimodal dataset and benchmark for pig diseases. I
 - Each original image is accompanied by a manually annotated, expert-reviewed caption describing visible evidence, including the location, severity, and appearance of abnormalities where applicable.
 - After data augmentation, the dataset contains **16,950 images**, with five images per sample group. The groups are split into training, validation, and test sets at an 8:1:1 ratio.
 
-| Split | Sample groups | Images |
-| :--- | ---: | ---: |
-| Training | 2,712 | 13,560 |
-| Validation | 339 | 1,695 |
-| Test | 339 | 1,695 |
-| **Total** | **3,390** | **16,950** |
-
-Original images and their augmented variants are assigned to the same split to prevent augmentation-induced data leakage.
-
 ## Benchmark
 
 PigHealthBench evaluates four capabilities through six evaluation datasets in each validation or test split.
@@ -52,13 +43,13 @@ PigHealthBench evaluates four capabilities through six evaluation datasets in ea
 | :--- | :--- | :--- |
 | **Domain Knowledge Memory** | Single-turn Q&A and multi-turn dialogues | 400 Q&A pairs + 140 dialogues |
 | **Professional Reasoning** | Single-turn Q&A and multi-turn dialogues | 400 Q&A pairs + 140 dialogues |
-| **Multi-Turn Interaction** | Memory, reasoning, and image-based dialogues | 140 + 140 + 400 dialogues |
 | **Visual Understanding** | Image captioning and image-based multi-turn dialogues | 1,695 image-caption pairs + 400 dialogues |
+| **Multi-Turn Interaction** | Memory, reasoning, and image-based dialogues | 140 + 140 + 400 dialogues |
 
 - **Domain Knowledge Memory:** Evaluates the mastery of pig disease knowledge and robustness to semantically equivalent question rephrasing using samples derived from the training data.
 - **Professional Reasoning:** Evaluates knowledge synthesis and inference in practical farming scenarios using expert-led, AI-assisted questions and dialogues whose answers require integrating knowledge from multiple training samples rather than direct recall.
-- **Multi-Turn Interaction:** Evaluates response accuracy and stability across dialogue turns, using the model's own previous responses as dialogue history.
 - **Visual Understanding:** Evaluates the recognition and description of visible abnormalities and the ability to integrate visual evidence with domain knowledge during image-based dialogues.
+- **Multi-Turn Interaction:** Evaluates response accuracy and stability across dialogue turns, using the model's own previous responses as dialogue history.
 
 Multi-turn dialogues are shared across the corresponding benchmarks rather than counted as independent datasets. Evaluation uses BLEU-1, METEOR, ROUGE-1/2/L, BERTScore, and a domain-specific AI-assisted metric assessing knowledge coverage (45 points), hallucination (45 points), and linguistic expression (10 points).
 
