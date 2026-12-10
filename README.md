@@ -13,7 +13,7 @@
 PigHealthBench is a Chinese multimodal dataset and benchmark for pig diseases. It comprises single-turn question-answer (Q&A) pairs, multi-turn dialogues, and images collected in real-world pig farming environments with professionally reviewed captions. We fine-tune seven representative multimodal large language models (MLLMs) and systematically evaluate four capabilities essential for practical applications: domain knowledge memory, professional reasoning, multi-turn interaction, and visual understanding. PigHealthBench provides a unified foundation for the development and evaluation of pig disease MLLMs.
 <img width="9684" height="3947" alt="整体流程" src="https://github.com/user-attachments/assets/48ea5374-7df0-4135-a3e2-9c68c12dd6f0" />
 
-**Appendix:** [View PDF](./Appendix.pdf)
+## Appendix: [View PDF](./Appendix.pdf)
 
 ## Datasets
 
