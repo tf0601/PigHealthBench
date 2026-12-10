@@ -1,5 +1,5 @@
-![Uploading 整体流程.jpg…]()
 [README.md](https://github.com/user-attachments/files/36156533/README.md)
+<img width="9684" height="3947" alt="整体流程" src="https://github.com/user-attachments/assets/48ea5374-7df0-4135-a3e2-9c68c12dd6f0" />
 
 # PigHealthBench
 
