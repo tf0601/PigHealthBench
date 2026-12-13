@@ -35,6 +35,10 @@ PigHealthBench is a Chinese multimodal dataset and benchmark for pig diseases. I
 - Each original image is accompanied by a manually annotated, expert-reviewed caption describing visible evidence, including the location, severity, and appearance of abnormalities where applicable.
 - After data augmentation, the dataset contains **16,950 images**, with five images per sample group. The groups are split into training, validation, and test sets at an 8:1:1 ratio.
 
+### Dataset Distribution
+
+For detailed distributions of the datasets, please refer to [Dataset_Distribution.xlsx](./Dataset_Distribution.xlsx).
+
 ## Benchmark
 
 PigHealthBench evaluates four capabilities through six evaluation datasets in each validation or test split.
@@ -61,7 +65,11 @@ PigHealthBench is intended for research and auxiliary pig health management, not
 
 ## Dataset Download
 
-[Download PigHealthBench](https://example.com/pighealthbench) (placeholder; download link coming soon)
+**Baidu Netdisk:** https://pan.baidu.com/s/1ATGysOuzETrWdNW6yHqBwQ?pwd=w5vj
+
+**Access Code:** w5vj
+
+*The dataset is currently being uploaded to Kaggle. The upload is expected to be completed within two days, and the Kaggle download link will be added accordingly.*
 
 ## License
 
