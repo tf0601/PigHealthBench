@@ -65,11 +65,7 @@ PigHealthBench is intended for research and auxiliary pig health management, not
 
 ## Dataset Download
 
-**Baidu Netdisk:** https://pan.baidu.com/s/1ATGysOuzETrWdNW6yHqBwQ?pwd=w5vj
-
-**Access Code:** w5vj
-
-*The dataset is currently being uploaded to Kaggle. The upload is expected to be completed within two days, and the Kaggle download link will be added accordingly.*
+**Kaggle:** https://www.kaggle.com/datasets/tianfanghzau/pighealthbench
 
 ## License
 
