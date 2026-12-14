@@ -57,7 +57,7 @@ Multi-turn dialogues are shared across the corresponding benchmarks rather than 
 
 ## Ethical Statement
 
-The images were collected through collaborating farms and data contributors without deliberately inducing diseases or performing additional animal interventions for data collection. The public release will exclude sensitive metadata and identifiable personal or farm information. Some images contain wounds, bleeding, lesions, or other potentially sensitive manifestations of pig diseases.
+The images were collected through collaborating farms and data contributors without deliberately inducing diseases or performing additional animal interventions for data collection. Sensitive metadata and identifiable personal or farm information have been removed from the publicly released dataset. Some images contain wounds, bleeding, lesions, or other potentially sensitive manifestations of pig diseases.
 
 PigHealthBench is intended for research and auxiliary pig health management, not autonomous clinical decision-making. Model responses may be inaccurate, incomplete, or hallucinatory and must not replace qualified veterinarians in diagnosis or treatment. Data release is subject to applicable authorization, privacy, copyright, and licensing requirements.
 
@@ -67,6 +67,6 @@ PigHealthBench is intended for research and auxiliary pig health management, not
 
 ## License
 
-The portions of PigHealthBench that the authors are authorized to license will be released under the [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) license.
+The portions of PigHealthBench that the authors are authorized to license are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) license.
 
 The license permits sharing and adaptation for non-commercial purposes, provided that appropriate attribution is given, the license is linked, and any changes are indicated. Commercial use of the licensed material is not permitted under this license. Third-party materials remain subject to their respective rights, licenses, and permissions.
