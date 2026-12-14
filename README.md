@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36156533/README.md)
-
 # PigHealthBench
 
 **Please cite the following paper if you use PigHealthBench in your research:**
